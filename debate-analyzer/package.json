@@ -1,0 +1,12 @@
+{
+  "name": "debate-analyzer",
+  "version": "1.0.0",
+  "scripts": {
+    "gateway": "cd api-gateway && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "install:gateway": "cd api-gateway && npm install",
+    "install:frontend": "cd frontend && npm install",
+    "install:all": "npm run install:gateway && npm run install:frontend"
+  },
+  "description": "NLP-powered Reddit debate analyzer"
+}
